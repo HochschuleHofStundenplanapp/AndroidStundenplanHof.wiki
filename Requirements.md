@@ -1,9 +1,10 @@
 Welcome to the AndroidStundenplanHof wiki!
 
 
-#International Office
-## Veranstaltungskalender in "Mein Stundenplan" ergänzen
-## Ringvorlesung ergänzen, Facebook Terminen, weitere Veranstaltungen
+International Office, Gespräche mit Jörg Noldin
+
+# Veranstaltungskalender in "Mein Stundenplan" ergänzen
+# Ringvorlesung ergänzen, Facebook Terminen, weitere Veranstaltungen
 
 # Vorlesungen in englischer Sprache (Prüfen)
 - Studiengänge werden in englischer Sprache (study programmes, Studiengang) auch geliefert
