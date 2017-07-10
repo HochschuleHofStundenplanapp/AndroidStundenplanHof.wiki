@@ -2,6 +2,8 @@
 Das Kalender Interface wird dazu genutzt die Vorlesungen und Änderungen in den Kalender des Gerätes einzutragen.
 Dazu wird der CalendarInterfaceController genutzt.
 
+![CalendarInterface Diagram](https://github.com/HochschuleHofStundenplanapp/AndroidStundenplanHof/blob/beta/Dokumentationen/Diagramme/CalendarInterfaceDiagram.png)
+
 # CalendarInterfaceController
 Über ihn wird das CalendarInterface gesteuert.
 Er bietet folgende Methoden:
